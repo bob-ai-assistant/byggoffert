@@ -26,7 +26,7 @@ export async function POST(request: NextRequest) {
     const prompt = buildPrompt(formData);
 
     const completion = await openai.chat.completions.create({
-      model: "gpt-4o",
+      model: "gpt-5-mini",
       messages: [
         {
           role: "system",
